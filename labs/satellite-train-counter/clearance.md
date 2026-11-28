@@ -54,3 +54,29 @@ Verdict: CLEARED WITH MUST-FIXES (1 and 2) before G1.
 1. Guardrail 9: [2] reworded to what is delivered (crew-run baseline, log sheet, handover call, method and code in Python, one-time, no updates after delivery). Open before the first sale: Mack tidies `build/code/` into a runnable pack.
 2. Guardrail 6: the "27 of 49" sentence is cut; the worked-example table now says what "clear" means.
 Should-fixes 1, 2, 3 and the duplicate source entry done. Still open: Sentinel Data Legal Notice text into lab.yaml (4); a second test site before the first sale (5).
+
+---
+RE-CLEARANCE · page.md "the count" (Fenn 7d38177, Ines d0bd9d7) · 2026-11-28
+Vera. Independent recount and recomputation.
+
+Verdict: CLEARED WITH MUST-FIXES (1 to 3). The earlier must-fixes are closed: "27 of 49" is gone from the page, and [2] now names what is delivered.
+
+Recount, 12-month CSV (127 rows): radar 83 (78 usable, 5 unusable), photo 44 (all usable). Usable 122. Trains 8 (radar 7: 6 Dec, 21 Mar, 11 May, 12 Jun, 24 Jul, 3 Sep, 14 Nov; photo 1: 6 Nov). Uncertain 6, all radar. Every page figure matches.
+Recomputed count: 8/122 = 6.56% x 730 h = 47.9 h; /16 to /10 = 3.0 to 4.8. With 14/122: 83.8 h, 5.2 to 8.4. Wilson 95% interval, lower bound from 8 and upper from 14: 1.53 to 13.4. Page says "3 to 8" and "1.5 to 13": correct.
+Stay-time sources: the producer.com pages return 403 to us. Search snippets confirm: "load 150 rail cars in 10 hours" (about 10 h from loop entry to rejoining the main line, G3 Rycroft, Alberta; G3 says under 10), and "Railway efficiency hits next level" (HEP trains go only to elevators that load in under 16 h). The Farms.com 14 h link was not checked. Note 16 h is a CP eligibility ceiling and 10 h is a G3 claim, so both are rough; the page already says "assumed, not measured", which is honest.
+Guardrails: 3 pass (no earnings or savings claim; [6] unchanged). 6 pass once must-fix 1 is in. 9 pass on the offer (refund covers a site with no public stay figure); see must-fix 3. 7, 8, 12, 15, 16, 17 unchanged, pass. Page checklist 1 to 8 pass.
+
+Is "a monthly train count, with its range" a promise we can keep on a buyer's 3 sites? Yes for loop grain terminals of the G3 kind, if the range is always given and the stay-time source is public (the refund line covers the rest). It cannot be an exact count, and the page says so. The word "count" in the headline and [2] reads more exact than the work is.
+
+CSV judgment calls: documented well enough. 11 radar passes flagged only by score B are logged "empty" with the reason in the CSV note, and the worked example explains why B was dropped (frozen or wet ground). The 4 wet-snow passes are marked unusable with the reason in the note and in the worked example. Risk: this method cannot catch a train that only B would have seen. Say so (should-fix 1).
+
+Must fix before G1:
+  1. Add the sampling assumption beside the stay-time one. Satellites pass at fixed local times (about 7 am, noon, 7 pm). "Moments that have nothing to do with the trains" holds only if trains are as likely to sit on the loop at those hours as any other. One bullet under "What to know about the count" (Fenn).
+  2. Headline and [2]: "About 3 to 8" is a point range; put "estimated" in front and the outer range in the headline line ("1.5 to 13 allowing for chance"), and say "estimated monthly train count" in [2] (Fenn). Brandon asked for "count"; an estimate with its range is the honest form of that.
+  3. Mack tidies build/code into the runnable pack with instructions that [2] promises, and confirms one more site works end to end (guardrail 9: nothing on sale until it is true).
+Should fix:
+  1. One line on the page that radar passes flagged only by the field-comparison score were logged empty, so a train could be missed.
+  2. Say "5 passes unusable" under the table, or add an Unusable column, so 127 against 122 is explained.
+  3. Open the Farms.com source in a browser (Ines); lab.yaml Sentinel-2 licence text still marked "TO VERIFY" (Mack).
+Corrections made by me: none this round.
+Flag to Brandon: none.
