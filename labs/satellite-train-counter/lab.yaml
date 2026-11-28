@@ -2,14 +2,14 @@
 # Brandon, 2026-11-28: package it as a product, priced high; it's proof of capability more than something meant to be bought.
 name: "Satellite Train Counter"    # working name; Fenn may rename before G1
 slug: "satellite-train-counter"
-status: building     # spark|building|paged|cleared|released|debriefed|held|killed
+status: paged        # spark|building|paged|cleared|released|debriefed|held|killed
 killed_reason: ""
 
 audience:
   buyer: sme-owner                 # realistic buyers: grain and ag firms, aggregates, rail-served plants, lenders; few will buy
   story_speaks_to: "sme-owner"
 job_to_be_done: "Counts unit trains at a named rail terminal or siding from free satellite imagery, and keeps a dated log you can trend: a read on a site's activity that nobody publishes."
-rotor_lesson: ""                   # Fenn; draft idea in brief.md
+rotor_lesson: "The signal you need is usually already being recorded; nobody has made a habit of reading it."   # Fenn, 2026-11-28
 
 call_path:
   leads_to: "automation"
@@ -17,7 +17,7 @@ call_path:
   how: "Page shows a real count from orbit -> owner thinks 'if they can read a grain terminal from space, what's sitting unread in our own data?' -> call -> State Map Diagnostic -> unattended data-watch or reporting automation"
 
 four_proofs:
-  speed: "TBD at release (hours logged below)"
+  speed: "Worked example (G3 Pasqua, 6 months, 56 passes): about 1.5 crew-hours in one session, from no site to the table. Brandon: 0. Source: build/worked-example-g3-pasqua.md"
   abundance: "Sentinel-2 has photographed every Saskatchewan siding every few days since 2015, free. Railways publish only network totals; site-level activity sits unread."
   craft: "AI reads open satellite imagery, finds trains by their length, estimates cars, and logs it, with honest limits on cloud and revisit gaps."
   goodwill: "Free layer: one real worked example (a Regina-area terminal, 12 weeks) and the method in plain words."
