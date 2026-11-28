@@ -5,7 +5,7 @@ Status: **draft for Vera's clearance**, then G1. Built to the eight-point checkl
 ---
 
 **[1] Was there a train at the terminal? We check from space, about twice a week.**
-Free satellite images of a rail terminal, read by AI and logged by date. Railways publish network totals. Nobody publishes this site by site.
+Free satellite images of a rail terminal, read by AI and logged by date. Railways publish network totals. We found no public count for a single site.
 
 ![Two satellite photos of the G3 Pasqua grain terminal near Moose Jaw, two days apart. On the left, 4 November: the oval loop track is pale and empty, and a dark line of cars sits on the main line along the bottom. On the right, 6 November: a dark string of railcars covers almost the whole loop.](build/images/optical-nov4-nov6.png)
 
