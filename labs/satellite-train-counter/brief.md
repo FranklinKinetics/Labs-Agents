@@ -36,8 +36,9 @@ That honesty is the Craft proof: showing exactly where the tool stops is what ma
 5. **Limits block**: misses, cloud gaps and confidence printed on every report.
 
 ## Must happen before G1 (Vera will check)
-- **One real worked example.** No invented counts, ever (guardrails 5, 6). Mack runs the skill on one Regina-area grain terminal for 12 weeks and we publish what it actually found, misses included.
-- **Imagery access from the crew's sessions.** Copernicus hosts may need allowing on the environment; to be tested in the build. If they can't be reached, Brandon runs the pulls from his laptop (log as Friction).
+- **One real worked example.** No invented counts, ever (guardrails 5, 6). Mack runs the skill on one Regina-area grain terminal (Brandon's choice, 2026-11-28) over 6 to 12 months and we publish what it actually found, misses included.
+- ~~Imagery access~~: **works from crew sessions** (tested 2026-11-28): Copernicus Data Space and the free Sentinel-2 archive on AWS (Earth Search) both answer, no account needed for the AWS copy.
+- **Fewer clear looks than hoped.** Over Regina, 5 Sep to 28 Nov 2026: 22 passes (Sentinel-2A, 2B and 2C), only **7 under 20% cloud** for the whole scene (Earth Search query, 2026-11-28). A site can be clear on a cloudy scene, so the real number is somewhat higher, but plan on roughly one usable look a week or two in autumn. The free example should cover **6 to 12 months**, not 12 weeks, to show a trend honestly.
 - **Licence check** on Sentinel-2 terms and attribution (Mack records, Vera checks).
 - **Setup fits guardrail 8**: crew does the 3-site setup and baseline; Brandon gives only the 20-minute handover. If a site needs more than that, it's consulting.
 - **No dark patterns (guardrail 9)**: "not designed to be purchased" stays internal. If someone buys, they get everything the page says.
@@ -48,4 +49,4 @@ Draft idea: *"The signal you need is usually already being recorded. Nobody is r
 
 ## Open questions for Brandon (via the queue, one at a time)
 - The price (see `price-read.md`).
-- Is a grain terminal the right first example, or does he want the crusher plant shown even at lower fidelity?
+- ~~First example~~: **a grain terminal** (Brandon, 2026-11-28).

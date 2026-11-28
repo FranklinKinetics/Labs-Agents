@@ -153,3 +153,4 @@ The record of truth. Brandon's decisions only, newest at the bottom. Include the
 | 2026-11-27 | The $79 product is a Squarespace digital product that delivers a Start Here PDF; setup details come back by email reply (no separate form). | Claude Code |
 | 2026-11-27 | Environment network: allowed Squarespace's style, image and font hosts (static1, assets, images CDN, definitions.sqspcdn.com, Typekit, Google Fonts) to match the brand. | Claude Code |
 | 2026-11-28 | Railcar siding tracker un-parked as a Lab: **Satellite Train Counter**. Packaged as a priced skill, deliberately expensive, as proof of capability rather than a product meant to sell; fidelity is limited and stated plainly. Success is measured in calls, not sales. Price decided at G1 (crew recommends CAD $2,400). | Claude Code (Brandon) |
+| 2026-11-28 | Satellite Train Counter: the first worked example is a Regina-area **grain terminal** (not the crusher plant). | Claude Code (Brandon) |
