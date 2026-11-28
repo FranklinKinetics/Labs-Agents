@@ -23,6 +23,7 @@ four_proofs:
   goodwill: "Free layer: one real worked example (a Regina-area terminal, 12 weeks) and the method in plain words."
 
 sources:   # Mack records, Vera checks independently before G1
+  - {name: "Copernicus Sentinel-1 radar", url: "https://dataspace.copernicus.eu", licence: "Free, full and open (Copernicus data policy)", notes: "TO VERIFY licence and credit; all-weather; free account needed on Data Space; AWS copy is requester-pays (avoid)"}
   - {name: "Copernicus Sentinel-2 imagery", url: "https://dataspace.copernicus.eu", licence: "Free, full and open (Copernicus data policy); credit 'Contains modified Copernicus Sentinel data [year]'", notes: "TO VERIFY: licence text and attribution wording; 10 m resolution; revisit ~5 days or better at this latitude"}
 
 hours:

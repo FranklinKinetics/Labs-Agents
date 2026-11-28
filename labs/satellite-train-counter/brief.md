@@ -28,9 +28,17 @@ Book a 20-minute call  ──►  State Map Diagnostic  ──►  data-watch / 
 
 That honesty is the Craft proof: showing exactly where the tool stops is what makes the capability believable.
 
+## Infrared and radar (Brandon asked, 2026-11-28)
+- **Infrared doesn't see through cloud.** Sentinel-2's near- and shortwave-infrared bands (10 m and 20 m) are blocked by cloud just like visible light. They do help on clear days: steel cars stand out against grass, gravel and snow, so v1 reads every clear pass in visible + infrared.
+- **Thermal infrared (Landsat) is too coarse**: about 100 m per pixel, so a train is invisible. Not used.
+- **Radar does see through cloud, day or night.** Sentinel-1 is free, about 10 m pixels, and steel railcars reflect radar brightly. Over Regina, 5 Sep to 28 Nov 2026: **14 radar passes (Sentinel-1C), all usable**, against 7 clear optical days (Earth Search query, 2026-11-28).
+- **Design change:** v1 reads both. Radar for the steady count, optical + infrared to confirm and to measure train length. Roughly two looks a week instead of one every week or two.
+- **Access:** the AWS copy of Sentinel-1 charges the downloader a few cents per scene (that would be spend, so G2), so pulls go through Copernicus Data Space, which is free but needs a free account. Licence wording to verify, as for Sentinel-2.
+- **Limit to state on the page:** radar shows bright lines, not pictures; telling a train from a row of parked cars or a building edge needs the track polygon and a before/after comparison. Car estimates still come from length.
+
 ## What's in "the skill" (v1)
 1. **Site setup**: name a site, get its coordinates and the track polygon to watch.
-2. **Pull passes**: list clear-sky Sentinel-2 passes for a date range (cloud threshold).
+2. **Pull passes**: every Sentinel-1 radar pass, plus clear-sky Sentinel-2 passes (cloud threshold), for a date range.
 3. **Read each pass**: AI marks trains on the track, measures length, estimates cars, scores confidence.
 4. **Log**: one row per pass (date, train yes/no, length, est. cars, confidence, cloud %), and a weekly trend chart.
 5. **Limits block**: misses, cloud gaps and confidence printed on every report.
