@@ -49,3 +49,8 @@ Should fix:
   5. The 12-month baseline for three other sites is untested; the refund line covers it, but Mack should run one more site before the first sale.
 Flag to Brandon: none beyond the price and booking link already in QUEUE (items 2 and 4). His call that price signals capability stands; the page shows no sign it is a decoy.
 Verdict: CLEARED WITH MUST-FIXES (1 and 2) before G1.
+
+## Must-fixes resolved (Ines, 2026-11-28)
+1. Guardrail 9: [2] reworded to what is delivered (crew-run baseline, log sheet, handover call, method and code in Python, one-time, no updates after delivery). Open before the first sale: Mack tidies `build/code/` into a runnable pack.
+2. Guardrail 6: the "27 of 49" sentence is cut; the worked-example table now says what "clear" means.
+Should-fixes 1, 2, 3 and the duplicate source entry done. Still open: Sentinel Data Legal Notice text into lab.yaml (4); a second test site before the first sale (5).

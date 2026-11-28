@@ -2,7 +2,7 @@
 # Brandon, 2026-11-28: package it as a product, priced high; it's proof of capability more than something meant to be bought.
 name: "Satellite Train Counter"    # working name; Fenn may rename before G1
 slug: "satellite-train-counter"
-status: paged        # spark|building|paged|cleared|released|debriefed|held|killed
+status: cleared        # spark|building|paged|cleared|released|debriefed|held|killed
 killed_reason: ""
 
 audience:
@@ -26,7 +26,6 @@ sources:   # Mack records, Vera checks independently before G1
   - {name: "Sentinel-1 RTC (Microsoft Planetary Computer)", url: "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc", licence: "CC BY 4.0 (collection metadata, checked 2026-11-28); RTC by Catalyst; Copernicus credit", notes: "no account; all-weather"}
   - {name: "Sentinel-2 L2A (Earth Search, AWS Open Data)", url: "https://earth-search.aws.element84.com/v1", licence: "Copernicus free, full and open; credit 'Contains modified Copernicus Sentinel data [year]'", notes: "no account; TO VERIFY licence text"}
   - {name: "G3 Pasqua facts", url: "https://world-grain.com/articles/6615-g3-opens-two-new-grain-terminals", licence: "cited", notes: "134-car loop, opened 2016"}
-  - {name: "Copernicus Sentinel-2 imagery", url: "https://dataspace.copernicus.eu", licence: "Free, full and open (Copernicus data policy); credit 'Contains modified Copernicus Sentinel data [year]'", notes: "TO VERIFY: licence text and attribution wording; 10 m resolution; revisit ~5 days or better at this latitude"}
 
 hours:
   brandon: 0
@@ -34,9 +33,9 @@ hours:
 
 offer:
   free_layer: "A real worked example (G3 Pasqua, 6 months, 56 looks, with misses and uncertain passes marked) and the method explained on the page"
-  paid_layer: "The Train Counter skill, set up by the crew for up to 3 sites the buyer names, with a 12-month baseline counted from the imagery archive, the log sheet, and a 20-minute handover call"
+  paid_layer: "Crew runs the counter on up to 3 sites the buyer names: 12-month baseline from the imagery archive, the log sheet, a 20-minute handover call, and the method and code (Python) to rerun it. One-time; no updates after delivery."
   price_cad: null                  # Brandon wants it high; recommendation CAD $2,400 in price-read.md (decided at G1)
-  format: "bundle"                 # claude-skill + setup-service + baseline report
+  format: "setup-service"          # crew-run baseline + code pack (a packaged Claude skill is a later step)
   checkout: "Squarespace Commerce, Labs store; setup details by email reply"
   refund_terms: "If we can't see trains at a site you name (too small, too cloudy), we say so before starting and refund in full."
 

@@ -26,13 +26,13 @@ Decide: nothing; reply "done" with the booking link and address.
 Squarespace can't be built from here (its API can't create digital products or pages). Follow `labs/truck-note-to-invoice/squarespace/build-sheet.md`: short links, the $79 product with the Start Here PDF, the Lab page, and one line in the order email. Keep everything hidden until item 1 passes.
 Decide: nothing; reply "built".
 
-### 4 · Price direction · Satellite Train Counter · 2026-11-28 · ~3 min · can wait
-Verdict: price it at **CAD $2,400** (skill + crew setup on 3 sites + 12-month baseline + 20-min handover). It's the store's top shelf; zero sales is fine, calls are the measure.
-• Real example done: **G3 Pasqua, 6 months, 56 looks (radar + optical); a train on the loop at 5 of them**. See `build/images/`.
-• Limits stated on the page: unit trains only, car count estimated from length, cloud gaps; small sidings need paid imagery (not in v1).
-• "Not designed to be purchased" stays internal: a buyer gets everything listed.
-Decide: $2,400? → A $2,400 · B $1,200 · C $4,800
-Detail: `labs/satellite-train-counter/` (brief.md, price-read.md)
+### 4 · G1 Release · Satellite Train Counter: page and price · 2026-11-28 · ~10 min · can wait a week
+Verdict: release the page with the G3 Pasqua example and a **CAD $2,400** price; keep the Buy button hidden until the code pack is tidied and a second site is tested.
+• **Look first (3 min):** `labs/satellite-train-counter/build/images/`: Nov 4 empty, Nov 6 a train on the loop; radar shows a full train through cloud on Nov 14.
+• Real result: 56 looks in 6 months, a train on the loop at 5. The page says plainly what it can't do (not trains per month; car numbers are floors). Vera cleared it; both must-fixes are done.
+• The buyer gets: we run it on 3 of their sites, a 12-month baseline, the log, your 20-min call, and the code. One-time. Ongoing watching is a call.
+Decide: release the page at $2,400? → pass · pass at $1,200 / $4,800 · hold
+Detail: `labs/satellite-train-counter/` (page.md, clearance.md, price-read.md)
 
 ## Done
 | Date | Item | Outcome |

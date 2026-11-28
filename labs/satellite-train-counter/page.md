@@ -28,13 +28,13 @@ When cloud hides the ground, radar still sees it. Sentinel-1 radar passes over i
 | Photo (clear days only) | 27 | 27 | 1 | 0 |
 | **Both** | **56** | **55** | **5** | **3** |
 
-That's about two looks a week. **A train was on the loop at 5 of 55 usable looks (9%).** Trains on 12 Jun, 24 Jul, 3 Sep, 6 Nov and 14 Nov. Estimated cars, from the length of track lit on radar: at least 97, at least 97, at least 55, not measured, at least 116. Only 27 of 49 photo passes were clear enough to use.
+That's about two looks a week. **A train was on the loop at 5 of 55 usable looks (9%).** Trains on 12 Jun, 24 Jul, 3 Sep, 6 Nov and 14 Nov. Estimated cars, from the length of track lit on radar: at least 97, at least 97, at least 55, not measured, at least 116.
 
 *Dates are UTC, as the satellites log them. A radar pass dated 14 Nov fell at about 6:50 pm on 13 Nov in Saskatchewan.*
 
 **How it works, in plain words**
 1. **Trace the track once.** On one clear image, draw the loop by hand: 13 points, 2.89 km of track. That fits 134 cars at about 18.3 m each, plus run-in track, a check that the trace is right.
-2. **Pull every pass.** Every radar pass, and every photo pass with under 5% cloud or shadow over the site. Both archives are free and need no account.
+2. **Pull every pass.** Every radar pass, and every photo pass with under 5% cloud or shadow over the site. Both archives are free; no account was needed for this run.
 3. **Score each pass.** Radar: is the track brighter than on other passes and than the field inside the loop? Photo: is the track darker than in nearby weeks?
 4. **Read what's flagged.** The AI looks at each flagged image and makes the call: train, empty, unsure or unusable, with a one-line reason.
 5. **Log it.** One row per pass, with the limits printed beside the result.
@@ -51,12 +51,15 @@ That's about two looks a week. **A train was on the loop at 5 of 55 usable looks
 
 **[2] Have it set up on your sites: CAD $[PRICE], once** [Buy]
 <!-- Price: Brandon decides at G1. Crew recommends CAD $2,400 (price-read.md). No "was" price, no countdown. -->
-- **The Train Counter skill**, set up by us for up to 3 rail sites you name.
+- **We run the counter for you** on up to 3 rail sites you name.
 - **A 12-month baseline** for each site, read from the imagery archive.
 - **The log sheet:** one row per pass, with date, train or not, estimated cars, confidence and cloud, and the limits printed on it.
 - **A 20-minute handover call with Brandon**, in the evening, to walk through your sites.
+- **The method and code** we used, with instructions, so a technical person can rerun it. It needs Python and nothing paid.
 
-You send the names or locations of your sites by email. If we can't see trains at a site you name (too small, too cloudy), we say so before starting and refund in full.
+It's a one-time read. We don't keep updating your log after delivery.
+
+You send the names or locations of your sites by email. We only watch company rail sites, use your site list only for this work, and delete it 30 days after delivery. If we can't see trains at a site you name (too small, too cloudy), we say so before starting and refund in full.
 
 **[4] Built with AI.** The worked example above took about 1.5 hours of crew time in one session, from no site to the table. Brandon's time: 0.
 
@@ -75,7 +78,7 @@ or just reply with a question.
 *Made by Franklin Kinetics.*
 
 ## Notes for Vera
-- **[2] Guardrail 9:** the page promises "the Train Counter skill". The code is still v0 scripts (`build/code/README.md`). Before G1, Mack must confirm the skill is packaged and what a buyer needs to run it (e.g. which Claude plan); if it needs anything else, add one line under [2].
+- **[2] Guardrail 9:** resolved 2026-11-28 (Ines): [2] now promises a crew-run baseline, the log sheet, the handover call and the method and code (Python, nothing paid), one-time, no updates after delivery. Mack must tidy `build/code/` into a runnable pack with instructions before the first sale.
 - **[2] Guardrail 8:** setup is crew work; Brandon gives only the 20-minute handover. The refund line is lab.yaml `refund_terms`, word for word in substance.
 - **Licences:** Sentinel-2 licence text is still marked "TO VERIFY" in lab.yaml. The credits line is copied from the worked example.
 - **Dates:** the CSV logs UTC. All radar passes (00:48 to 00:56 UTC) were the evening before in local time; the page says so once rather than shifting dates away from the CSV and image labels.

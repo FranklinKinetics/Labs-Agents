@@ -11,7 +11,7 @@ The loop we traced measures **2.89 km** of centreline (330 m beside the elevator
 | | Passes | Usable | Train on the loop | Uncertain |
 |---|---|---|---|---|
 | Radar (Sentinel-1, ~6:50 pm local) | 29 | 28 | **4** (12 Jun, 24 Jul, 3 Sep, 14 Nov) | 3 (5 Jun, 5 Aug, 15 Sep) |
-| Optical (Sentinel-2, ~noon local, clear sky only) | 27 clear of 49 | 27 | **1** (6 Nov) | 0 |
+| Optical (Sentinel-2, ~noon local, clear sky only) | 27 clear (< 5% cloud or shadow over the site) | 27 | **1** (6 Nov) | 0 |
 | **Both** | **56 looks, about 2 a week** | 55 | **5** | 3 |
 
 **A train was on the loop at 5 of 55 usable looks (9%), with 3 more uncertain.** Car estimates from the length lit on radar: at least 97 (12 Jun), 97 (24 Jul), 55 (3 Sep), 116 (14 Nov). Radar only lights part of a train, so these are floors, not counts.
