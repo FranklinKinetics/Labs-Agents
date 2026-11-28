@@ -18,7 +18,7 @@ call_path:
 
 four_proofs:
   speed: "Worked example (G3 Pasqua, 6 months, 56 passes): about 1.5 crew-hours in one session, from no site to the table. Brandon: 0. Source: build/worked-example-g3-pasqua.md"
-  abundance: "Sentinel-2 has photographed every Saskatchewan siding every few days since 2015, free. Railways publish only network totals; site-level activity sits unread."
+  abundance: "Sentinel-2 has photographed every Saskatchewan siding every few days for years, free. Railways publish only network totals; site-level activity sits unread."
   craft: "AI reads open satellite imagery, finds trains by their length, estimates cars, and logs it, with honest limits on cloud and revisit gaps."
   goodwill: "Free layer: one real worked example (a Regina-area terminal, 12 weeks) and the method in plain words."
 
@@ -33,7 +33,7 @@ hours:
   crew_sessions: 1                 # worked example ~1.5 crew-hours (2026-11-28)
 
 offer:
-  free_layer: "A real worked example (one terminal, 12 weeks of counts, with misses marked) and the method explained on the page"
+  free_layer: "A real worked example (G3 Pasqua, 6 months, 56 looks, with misses and uncertain passes marked) and the method explained on the page"
   paid_layer: "The Train Counter skill, set up by the crew for up to 3 sites the buyer names, with a 12-month baseline counted from the imagery archive, the log sheet, and a 20-minute handover call"
   price_cad: null                  # Brandon wants it high; recommendation CAD $2,400 in price-read.md (decided at G1)
   format: "bundle"                 # claude-skill + setup-service + baseline report
