@@ -39,3 +39,19 @@ About 1.5 crew-hours in one session, from no site to this table. Brandon: 0.
 
 ## Credits
 Contains modified Copernicus Sentinel data 2026. Sentinel-1 RTC processed by Catalyst, distributed by Microsoft Planetary Computer (CC BY 4.0). Sentinel-2 L2A via Earth Search (Element 84) on the Registry of Open Data on AWS.
+
+---
+
+## Update, same day: a full year, and a monthly train count
+Brandon (2026-11-28): "We can get it to count trains for sure… bigger promise." So the example now covers **28 Nov 2025 to 28 Nov 2026**, and turns sightings into trains per month. Data: `data/g3-pasqua-passes-12-months.csv`; code: `code/pull_early.py`, `code/year.py`.
+
+**A year of looks.** 127 passes (83 radar, 44 clear photo); 122 usable. Over the winter a third radar orbit (about 7 am local) adds morning looks. **A train was on the loop at 8 looks** (6 Dec, 21 Mar, 11 May, 12 Jun, 24 Jul, 3 Sep, 6 Nov, 14 Nov) and **uncertain at 6**.
+
+What changed in the method: score B (track against the field) breaks on frozen or wet ground, where empty rails stand out, so radar is flagged by score A (each spot against the same spot on the same orbit) and every flag is read by eye. Passes flagged only by B are logged as empty, with that reason. Four winter radar passes washed out by wet snow are unusable. In winter photos, dark marks by the elevator are long shadows, not cars.
+
+**From sightings to a count.** If a look lands at a random moment, the share of looks that find a train equals the share of the month a train is on the loop. Divide that time by how long one train stays, and you have trains per month.
+- Share of looks with a train: 8 of 122 (6.6%), or 14 of 122 (11.5%) if every uncertain look was a train.
+- How long a train stays: CP sends its long trains only to elevators that load them **in under 16 hours** ([Western Producer](https://www.producer.com/news/railway-efficiency-hits-next-level)); comparable loop terminals report **about 10 hours**. We use 10 to 16.
+- **Result: about 3 to 8 trains a month** (3.0 to 4.8 on confirmed looks, 5.2 to 8.4 counting the uncertain ones). With the sampling error on 122 looks (95% Wilson interval), the outer range is **1.5 to 13**.
+
+**What would make it exact.** The two soft spots are the stay time (assumed, not measured) and the uncertain looks. Free fixes: catch the same train on same-day looks (7 am radar, noon photo, 7 pm radar) to measure the stay directly, and add years of archive. A count of every single train needs daily imagery, which is paid (G2).
