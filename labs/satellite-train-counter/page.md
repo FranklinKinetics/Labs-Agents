@@ -30,7 +30,7 @@ When cloud hides the ground, radar still sees it. Sentinel-1 radar passes over e
 
 **A train was on the loop at 8 of 122 usable looks**, and maybe at 6 more. Trains on 6 Dec, 21 Mar, 11 May, 12 Jun, 24 Jul, 3 Sep, 6 Nov and 14 Nov.
 
-**From sightings to a count.** The satellites look at moments that have nothing to do with the trains, so the share of looks that find a train is the share of the month a train sits on the loop: 8 of 122 looks comes to about 48 hours a month. A train stays 10 to 16 hours (public figures: CP sends its long trains only to elevators that load them in under 16 hours, per the [Western Producer](https://www.producer.com/news/railway-efficiency-hits-next-level), and comparable loop terminals report about 10), so that's 3 to 5 trains a month, or up to 8 if every unsure look was a train.
+**From sightings to a count.** The satellites look at moments that have nothing to do with the trains, so the share of looks that find a train is the share of the month a train sits on the loop: 8 of 122 looks comes to about 48 hours a month. A train stays 10 to 16 hours (public figures: CP sends its long trains only to elevators that load them in under 16 hours, per the [Western Producer](https://www.producer.com/news/railway-efficiency-hits-next-level), and G3's own loop sites load a 150-car train in about 10, per the [Western Producer](https://www.producer.com/crops/load-150-rail-cars-in-10-hours/)), so that's 3 to 5 trains a month, or up to 8 if every unsure look was a train.
 
 With only 122 looks, chance alone could move it: the outer range is **1.5 to 13 trains a month**.
 
@@ -64,7 +64,7 @@ With only 122 looks, chance alone could move it: the outer range is **1.5 to 13 
 
 It's a one-time read. We don't keep updating your log after delivery.
 
-You send the names or locations of your sites by email. We only watch company rail sites, use your site list only for this work, and delete it 30 days after delivery. If we can't see trains at a site you name (too small, too cloudy), we say so before starting and refund in full.
+You send the names or locations of your sites by email. We only watch company rail sites, use your site list only for this work, and delete it 30 days after delivery. If we can't see trains at a site you name (too small, too cloudy), or can't find a public figure for how long trains stay there, we say so before starting and refund in full.
 
 **[4] Built with AI.** The worked example took about 1.5 hours of crew time for the first six months, and about 1 more hour for the full year and the count. Brandon's time: 0.
 
@@ -87,8 +87,8 @@ or just reply with a question.
 - **[2] Guardrail 8:** setup is crew work; Brandon gives only the 20-minute handover. The refund line is lab.yaml `refund_terms`, word for word in substance.
 - **Licences:** Sentinel-2 licence text is still marked "TO VERIFY" in lab.yaml. The credits line is copied from the worked example.
 - **Dates:** the CSV logs UTC. Evening radar passes (00:48 to 00:56 UTC) were the evening before in local time; winter morning passes (about 13:07 to 13:15 UTC) are the same day. The page says so once rather than shifting dates away from the CSV and image labels.
-- **The count (revision 2026-11-28):** 8/122 = 6.6% of ~730 h = ~48 h/month; ÷16 to ÷10 = 3.0 to 4.8; with uncertain, 14/122 = 5.2 to 8.4; outer 1.5 to 13 (Wilson 95%), all from the worked-example update. "About 10 hours" for comparable terminals has no link in the worked example; Mack to add the source. The 10 to 16 h stay is for loop grain terminals; for a buyer's site of another kind, the stay figure must come from public figures for that kind of site or the count can't be given (refund terms may need a line; Ines/Brandon).
+- **The count (revision 2026-11-28):** 8/122 = 6.6% of ~730 h = ~48 h/month; ÷16 to ÷10 = 3.0 to 4.8; with uncertain, 14/122 = 5.2 to 8.4; outer 1.5 to 13 (Wilson 95%), all from the worked-example update. "About 10 hours" now cited (Western Producer, G3 loop sites; also Farms.com, a 134-car loop in under 14 hours) in the page and worked example. The 10 to 16 h stay is for loop grain terminals; for a buyer's site of another kind, the stay figure must come from public figures for that kind of site or the count can't be given (refund line added: no public stay figure, no sale).
 - **Car floors** are from the 6-month CSV (the 12-month CSV has no car column).
-- **lab.yaml offer** free_layer still says 6 months and paid_layer doesn't name the monthly count; the page now does. Ines to align the card (offer wording, not a price or decision).
+- **lab.yaml offer:** aligned with the page (Ines, 2026-11-28).
 - **Guardrail 11:** G3 Pasqua is named only as a facility, with cited public facts (opened 2016, 134-car loop). No volumes, no people, no endorsement implied.
 - [6] describes a routine; no result, saving or automation price.

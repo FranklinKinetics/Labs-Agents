@@ -32,12 +32,12 @@ hours:
   crew_sessions: 1                 # worked example ~1.5 crew-hours (2026-11-28)
 
 offer:
-  free_layer: "A real worked example (G3 Pasqua, 6 months, 56 looks, with misses and uncertain passes marked) and the method explained on the page"
-  paid_layer: "Crew runs the counter on up to 3 sites the buyer names: 12-month baseline from the imagery archive, the log sheet, a 20-minute handover call, and the method and code (Python) to rerun it. One-time; no updates after delivery."
+  free_layer: "A real worked example (G3 Pasqua, 12 months, 122 usable looks, about 3 to 8 trains a month with its range; misses and uncertain passes marked) and the method explained on the page"
+  paid_layer: "Crew runs the counter on up to 3 sites the buyer names: a monthly train count for each, with its range, over a 12-month baseline from the imagery archive, the log sheet, a 20-minute handover call, and the method and code (Python) to rerun it. One-time; no updates after delivery."
   price_cad: null                  # Brandon wants it high; recommendation CAD $2,400 in price-read.md (decided at G1)
   format: "setup-service"          # crew-run baseline + code pack (a packaged Claude skill is a later step)
   checkout: "Squarespace Commerce, Labs store; setup details by email reply"
-  refund_terms: "If we can't see trains at a site you name (too small, too cloudy), we say so before starting and refund in full."
+  refund_terms: "If we can't see trains at a site you name (too small, too cloudy), or can't find a public figure for how long trains stay there, we say so before starting and refund in full."
 
 release:
   date: ""
