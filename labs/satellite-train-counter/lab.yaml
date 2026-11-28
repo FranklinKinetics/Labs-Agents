@@ -2,8 +2,9 @@
 # Brandon, 2026-11-28: package it as a product, priced high; it's proof of capability more than something meant to be bought.
 name: "Satellite Train Counter"    # working name; Fenn may rename before G1
 slug: "satellite-train-counter"
-status: cleared        # spark|building|paged|cleared|released|debriefed|held|killed
+status: held        # spark|building|paged|cleared|released|debriefed|held|killed
 killed_reason: ""
+held_reason: "Brandon, 2026-11-28: impressive, but no clear Call Path to an owner-led firm's own work. Page cleared and work saved; revisit if a grain company, lender or shortline prospect appears."
 
 audience:
   buyer: sme-owner                 # realistic buyers: grain and ag firms, aggregates, rail-served plants, lenders; few will buy

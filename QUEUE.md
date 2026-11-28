@@ -26,15 +26,8 @@ Decide: nothing; reply "done" with the booking link and address.
 Squarespace can't be built from here (its API can't create digital products or pages). Follow `labs/truck-note-to-invoice/squarespace/build-sheet.md`: short links, the $79 product with the Start Here PDF, the Lab page, and one line in the order email. Keep everything hidden until item 1 passes.
 Decide: nothing; reply "built".
 
-### 4 · G1 Release · Satellite Train Counter: page and price · 2026-11-28 · ~10 min · can wait a week
-Verdict: release the page, which promises an **estimated monthly train count**, at **CAD $2,400**; keep Buy hidden until the code pack and a second test site are done.
-• **Look first (3 min):** `labs/satellite-train-counter/build/images/`: Nov 4 empty, Nov 6 a train on the loop; radar shows a full train through cloud on Nov 14.
-• Real result: G3 Pasqua, 12 months, 122 looks → **an estimated 3 to 8 trains a month** (1.5 to 13 at the outside). Assumptions (stay time, timing) are printed on the page. Vera re-cleared it; must-fixes done.
-• Buyer gets: that count for up to 3 of their sites, the 12-month log, your 20-min call, the code. One-time. An exact count of every train needs paid daily imagery (G2, not offered).
-Decide: release the page at $2,400? → pass · pass at $1,200 / $4,800 · hold
-Detail: `labs/satellite-train-counter/` (page.md, clearance.md, price-read.md)
-
 ## Done
 | Date | Item | Outcome |
 |---|---|---|
 | 2026-11-26 | Invoice Clock G1 packet | withdrawn: Brandon chose a useful tool instead (Truck Note to Invoice) |
+| 2026-11-28 | Satellite Train Counter G1 packet | withdrawn: Brandon held the Lab (no clear path to a call) |
