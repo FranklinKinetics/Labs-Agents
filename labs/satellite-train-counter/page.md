@@ -5,7 +5,7 @@ Status: **draft for Vera's clearance**, then G1. Built to the eight-point checkl
 ---
 
 **[1] How many trains load at that terminal each month? We count them from space.**
-**About 3 to 8 trains a month** at the G3 Pasqua grain terminal over the past year, counted from free satellite images read by AI. Railways publish network totals. We found no public count for a single site.
+**An estimated 3 to 8 trains a month** at the G3 Pasqua grain terminal over the past year (1.5 to 13 at the outside), from free satellite images read by AI. Railways publish network totals. We found no public count for a single site.
 
 ![Two satellite photos of the G3 Pasqua grain terminal near Moose Jaw, two days apart. On the left, 4 November: the oval loop track is pale and empty, and a dark line of cars sits on the main line along the bottom. On the right, 6 November: a dark string of railcars covers almost the whole loop.](build/images/optical-nov4-nov6.png)
 
@@ -30,7 +30,7 @@ When cloud hides the ground, radar still sees it. Sentinel-1 radar passes over e
 
 **A train was on the loop at 8 of 122 usable looks**, and maybe at 6 more. Trains on 6 Dec, 21 Mar, 11 May, 12 Jun, 24 Jul, 3 Sep, 6 Nov and 14 Nov.
 
-**From sightings to a count.** The satellites look at moments that have nothing to do with the trains, so the share of looks that find a train is the share of the month a train sits on the loop: 8 of 122 looks comes to about 48 hours a month. A train stays 10 to 16 hours (public figures: CP sends its long trains only to elevators that load them in under 16 hours, per the [Western Producer](https://www.producer.com/news/railway-efficiency-hits-next-level), and G3's own loop sites load a 150-car train in about 10, per the [Western Producer](https://www.producer.com/crops/load-150-rail-cars-in-10-hours/)), so that's 3 to 5 trains a month, or up to 8 if every unsure look was a train.
+**From sightings to a count.** The satellites pass at fixed times of day (about 7 am, noon and 7 pm). If trains load at any hour, the share of looks that find a train is the share of the month a train sits on the loop: 8 of 122 looks comes to about 48 hours a month. A train stays 10 to 16 hours (public figures: CP sends its long trains only to elevators that load them in under 16 hours, per the [Western Producer](https://www.producer.com/news/railway-efficiency-hits-next-level), and G3's own loop sites load a 150-car train in about 10, per the [Western Producer](https://www.producer.com/crops/load-150-rail-cars-in-10-hours/)), so that's 3 to 5 trains a month, or up to 8 if every unsure look was a train.
 
 With only 122 looks, chance alone could move it: the outer range is **1.5 to 13 trains a month**.
 
@@ -46,6 +46,7 @@ With only 122 looks, chance alone could move it: the outer range is **1.5 to 13 
 
 **What to know about the count**
 - **It's an estimate with a range.** About 3 to 8 a month, outer range 1.5 to 13. More looks and more years narrow it.
+- **Timing is assumed to be random.** The satellites pass at fixed hours. If trains load mostly at certain times of day, the estimate shifts.
 - **The stay time is assumed, not measured.** The 10 to 16 hours come from public figures. If trains stay longer, the count is lower; shorter, higher.
 - **A count of every single train needs daily imagery,** which is paid and not in this version.
 - **Car numbers are floors.** They come from the length radar lights up, and radar lights only part of a train. The 14 Nov train lit at least 116 cars.
@@ -57,7 +58,7 @@ With only 122 looks, chance alone could move it: the outer range is **1.5 to 13 
 
 **[2] Have it set up on your sites: CAD $[PRICE], once** [Buy]
 <!-- Price: Brandon decides at G1. Crew recommends CAD $2,400 (price-read.md). No "was" price, no countdown. -->
-- **A monthly train count for each site, with its range**, for up to 3 rail sites you name, over a 12-month baseline read from the imagery archive. We run it for you.
+- **An estimated monthly train count for each site, with its range** (like the 1.5 to 13 above), for up to 3 rail sites you name, over a 12-month baseline read from the imagery archive. We run it for you.
 - **The log sheet:** one row per pass, with date, train or not, estimated cars, confidence and cloud, and the limits printed on it.
 - **A 20-minute handover call with Brandon**, in the evening, to walk through your sites.
 - **The method and code** we used, with instructions, so a technical person can rerun it. It needs Python and nothing paid.

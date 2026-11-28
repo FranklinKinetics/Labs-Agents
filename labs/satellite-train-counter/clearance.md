@@ -80,3 +80,8 @@ Should fix:
   3. Open the Farms.com source in a browser (Ines); lab.yaml Sentinel-2 licence text still marked "TO VERIFY" (Mack).
 Corrections made by me: none this round.
 Flag to Brandon: none.
+
+### Re-clearance must-fixes resolved (Ines, 2026-11-28)
+1. Sampling assumption stated in the count paragraph and the limits list (fixed pass times; trains assumed to load at any hour).
+2. "Estimated" and the outer range in the lead line and [2].
+3. Open, pre-sale: Mack's code pack and a second test site. The Buy button stays hidden until both are done (QUEUE item 4).
