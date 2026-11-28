@@ -23,12 +23,14 @@ four_proofs:
   goodwill: "Free layer: one real worked example (a Regina-area terminal, 12 weeks) and the method in plain words."
 
 sources:   # Mack records, Vera checks independently before G1
-  - {name: "Copernicus Sentinel-1 radar", url: "https://dataspace.copernicus.eu", licence: "Free, full and open (Copernicus data policy)", notes: "TO VERIFY licence and credit; all-weather; free account needed on Data Space; AWS copy is requester-pays (avoid)"}
+  - {name: "Sentinel-1 RTC (Microsoft Planetary Computer)", url: "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc", licence: "CC BY 4.0 (collection metadata, checked 2026-11-28); RTC by Catalyst; Copernicus credit", notes: "no account; all-weather"}
+  - {name: "Sentinel-2 L2A (Earth Search, AWS Open Data)", url: "https://earth-search.aws.element84.com/v1", licence: "Copernicus free, full and open; credit 'Contains modified Copernicus Sentinel data [year]'", notes: "no account; TO VERIFY licence text"}
+  - {name: "G3 Pasqua facts", url: "https://world-grain.com/articles/6615-g3-opens-two-new-grain-terminals", licence: "cited", notes: "134-car loop, opened 2016"}
   - {name: "Copernicus Sentinel-2 imagery", url: "https://dataspace.copernicus.eu", licence: "Free, full and open (Copernicus data policy); credit 'Contains modified Copernicus Sentinel data [year]'", notes: "TO VERIFY: licence text and attribution wording; 10 m resolution; revisit ~5 days or better at this latitude"}
 
 hours:
   brandon: 0
-  crew_sessions: 1
+  crew_sessions: 1                 # worked example ~1.5 crew-hours (2026-11-28)
 
 offer:
   free_layer: "A real worked example (one terminal, 12 weeks of counts, with misses marked) and the method explained on the page"

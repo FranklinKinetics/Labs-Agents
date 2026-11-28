@@ -1,0 +1,57 @@
+pass,sensor,auto_score_A_m,auto_score_B_m,final_call,est_cars,note
+2026-05-28 18:10 UTC,optical (Sentinel-2),,1920,empty,,bright ballast; no comparable passes for the auto score
+2026-05-30 00:48 UTC,radar (Sentinel-1),0,700,empty,,
+2026-05-31 00:48 UTC,radar (Sentinel-1),0,0,unusable,,different footprint; loop out of frame
+2026-06-04 00:56 UTC,radar (Sentinel-1),0,100,empty,,
+2026-06-05 00:56 UTC,radar (Sentinel-1),50,1510,uncertain,,"rails visible, beaded; could be empty track on a dark field"
+2026-06-12 00:48 UTC,radar (Sentinel-1),1100,1780,train,≥97,south leg and east side lit
+2026-06-17 00:56 UTC,radar (Sentinel-1),50,840,empty,,
+2026-06-24 00:48 UTC,radar (Sentinel-1),0,230,empty,,
+2026-06-30 00:48 UTC,radar (Sentinel-1),0,0,empty,,
+2026-07-05 00:56 UTC,radar (Sentinel-1),60,0,empty,,
+2026-07-05 18:20 UTC,optical (Sentinel-2),,80,empty,,
+2026-07-10 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-07-12 00:48 UTC,radar (Sentinel-1),0,190,empty,,faint rails only
+2026-07-17 00:56 UTC,radar (Sentinel-1),0,0,empty,,
+2026-07-17 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-07-22 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-07-24 00:48 UTC,radar (Sentinel-1),1080,1770,train,≥97,"whole loop lit, beaded"
+2026-07-25 18:20 UTC,optical (Sentinel-2),,1210,empty,,haze tripped the auto score; loop matches 22 Jul
+2026-07-27 18:10 UTC,optical (Sentinel-2),,260,empty,,
+2026-07-30 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-08-01 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-08-04 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-08-05 00:48 UTC,radar (Sentinel-1),1180,200,uncertain,,crop texture confuses the loop
+2026-08-10 00:56 UTC,radar (Sentinel-1),150,0,empty,,
+2026-08-19 18:20 UTC,optical (Sentinel-2),,1510,empty,,harvest change tripped the auto score; ballast visible
+2026-08-22 00:56 UTC,radar (Sentinel-1),300,0,empty,,
+2026-08-26 18:10 UTC,optical (Sentinel-2),,130,empty,,
+2026-08-29 00:48 UTC,radar (Sentinel-1),0,0,empty,,
+2026-09-03 00:56 UTC,radar (Sentinel-1),1010,1000,train,≥55,"south leg bright, sides lit"
+2026-09-05 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-09-10 00:48 UTC,radar (Sentinel-1),130,0,empty,,
+2026-09-13 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-09-15 00:56 UTC,radar (Sentinel-1),1930,360,uncertain,,short lit stretch on south leg; maybe part of a train
+2026-09-18 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-09-22 00:48 UTC,radar (Sentinel-1),0,0,empty,,
+2026-09-25 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-09-27 00:56 UTC,radar (Sentinel-1),0,140,empty,,
+2026-09-27 18:10 UTC,optical (Sentinel-2),,150,empty,,
+2026-09-28 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-10-03 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-10-04 00:48 UTC,radar (Sentinel-1),0,80,empty,,
+2026-10-05 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-10-16 00:48 UTC,radar (Sentinel-1),0,0,empty,,
+2026-10-18 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-10-21 00:56 UTC,radar (Sentinel-1),0,160,empty,,
+2026-10-25 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-10-28 00:48 UTC,radar (Sentinel-1),0,0,empty,,
+2026-11-02 00:56 UTC,radar (Sentinel-1),0,100,empty,,
+2026-11-04 18:10 UTC,optical (Sentinel-2),,0,empty,,loop empty; a train is on the main line beside the switch (not counted; waiting or passing, one image cannot tell)
+2026-11-06 18:10 UTC,optical (Sentinel-2),,790,train,not measured,dark string of cars on almost the whole loop; length not measured (auto score under-reads it)
+2026-11-07 18:20 UTC,optical (Sentinel-2),,0,empty,,
+2026-11-09 00:48 UTC,radar (Sentinel-1),0,0,empty,,
+2026-11-09 18:10 UTC,optical (Sentinel-2),,0,empty,,
+2026-11-14 00:56 UTC,radar (Sentinel-1),980,2130,train,≥116,whole loop bright: full train
+2026-11-21 00:48 UTC,radar (Sentinel-1),0,90,empty,,
+2026-11-24 18:10 UTC,optical (Sentinel-2),,0,empty,,

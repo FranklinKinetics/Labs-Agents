@@ -33,7 +33,7 @@ That honesty is the Craft proof: showing exactly where the tool stops is what ma
 - **Thermal infrared (Landsat) is too coarse**: about 100 m per pixel, so a train is invisible. Not used.
 - **Radar does see through cloud, day or night.** Sentinel-1 is free, about 10 m pixels, and steel railcars reflect radar brightly. Over Regina, 5 Sep to 28 Nov 2026: **14 radar passes (Sentinel-1C), all usable**, against 7 clear optical days (Earth Search query, 2026-11-28).
 - **Design change:** v1 reads both. Radar for the steady count, optical + infrared to confirm and to measure train length. Roughly two looks a week instead of one every week or two.
-- **Access:** the AWS copy of Sentinel-1 charges the downloader a few cents per scene (that would be spend, so G2), so pulls go through Copernicus Data Space, which is free but needs a free account. Licence wording to verify, as for Sentinel-2.
+- **Access:** the AWS copy of Sentinel-1 charges the downloader (avoided). ~~Copernicus account~~ not needed: Microsoft Planetary Computer serves terrain-corrected Sentinel-1 free with no account, CC BY 4.0 (checked 2026-11-28).
 - **Limit to state on the page:** radar shows bright lines, not pictures; telling a train from a row of parked cars or a building edge needs the track polygon and a before/after comparison. Car estimates still come from length.
 
 ## What's in "the skill" (v1)
