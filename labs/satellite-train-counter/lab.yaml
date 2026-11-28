@@ -1,0 +1,49 @@
+# Lab card. Created 2026-11-28 from the parked "Railcar siding tracker" spark.
+# Brandon, 2026-11-28: package it as a product, priced high; it's proof of capability more than something meant to be bought.
+name: "Satellite Train Counter"    # working name; Fenn may rename before G1
+slug: "satellite-train-counter"
+status: building     # spark|building|paged|cleared|released|debriefed|held|killed
+killed_reason: ""
+
+audience:
+  buyer: sme-owner                 # realistic buyers: grain and ag firms, aggregates, rail-served plants, lenders; few will buy
+  story_speaks_to: "sme-owner"
+job_to_be_done: "Counts unit trains at a named rail terminal or siding from free satellite imagery, and keeps a dated log you can trend: a read on a site's activity that nobody publishes."
+rotor_lesson: ""                   # Fenn; draft idea in brief.md
+
+call_path:
+  leads_to: "automation"
+  role: "proof of capability (anchor product). Success is calls, not sales."
+  how: "Page shows a real count from orbit -> owner thinks 'if they can read a grain terminal from space, what's sitting unread in our own data?' -> call -> State Map Diagnostic -> unattended data-watch or reporting automation"
+
+four_proofs:
+  speed: "TBD at release (hours logged below)"
+  abundance: "Sentinel-2 has photographed every Saskatchewan siding every few days since 2015, free. Railways publish only network totals; site-level activity sits unread."
+  craft: "AI reads open satellite imagery, finds trains by their length, estimates cars, and logs it, with honest limits on cloud and revisit gaps."
+  goodwill: "Free layer: one real worked example (a Regina-area terminal, 12 weeks) and the method in plain words."
+
+sources:   # Mack records, Vera checks independently before G1
+  - {name: "Copernicus Sentinel-2 imagery", url: "https://dataspace.copernicus.eu", licence: "Free, full and open (Copernicus data policy); credit 'Contains modified Copernicus Sentinel data [year]'", notes: "TO VERIFY: licence text and attribution wording; 10 m resolution; revisit ~5 days or better at this latitude"}
+
+hours:
+  brandon: 0
+  crew_sessions: 1
+
+offer:
+  free_layer: "A real worked example (one terminal, 12 weeks of counts, with misses marked) and the method explained on the page"
+  paid_layer: "The Train Counter skill, set up by the crew for up to 3 sites the buyer names, with a 12-month baseline counted from the imagery archive, the log sheet, and a 20-minute handover call"
+  price_cad: null                  # Brandon wants it high; recommendation CAD $2,400 in price-read.md (decided at G1)
+  format: "bundle"                 # claude-skill + setup-service + baseline report
+  checkout: "Squarespace Commerce, Labs store; setup details by email reply"
+  refund_terms: "If we can't see trains at a site you name (too small, too cloudy), we say so before starting and refund in full."
+
+release:
+  date: ""
+  store_url: ""
+
+signals:
+  visits: 0
+  contacts: 0
+  calls: 0
+  clients: 0
+  log: []

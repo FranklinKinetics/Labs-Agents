@@ -26,6 +26,14 @@ Decide: nothing; reply "done" with the booking link and address.
 Squarespace can't be built from here (its API can't create digital products or pages). Follow `labs/truck-note-to-invoice/squarespace/build-sheet.md`: short links, the $79 product with the Start Here PDF, the Lab page, and one line in the order email. Keep everything hidden until item 1 passes.
 Decide: nothing; reply "built".
 
+### 4 · Price direction · Satellite Train Counter · 2026-11-28 · ~3 min · can wait
+Verdict: price it at **CAD $2,400** (skill + crew setup on 3 sites + 12-month baseline + 20-min handover). It's the store's top shelf; zero sales is fine, calls are the measure.
+• Nothing goes public until Mack has one **real** 12-week count on a Regina-area grain terminal, misses included.
+• Limits stated on the page: unit trains only, car count estimated from length, cloud gaps; small sidings need paid imagery (not in v1).
+• "Not designed to be purchased" stays internal: a buyer gets everything listed.
+Decide: $2,400? → A $2,400 · B $1,200 · C $4,800
+Detail: `labs/satellite-train-counter/` (brief.md, price-read.md)
+
 ## Done
 | Date | Item | Outcome |
 |---|---|---|
