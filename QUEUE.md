@@ -2,7 +2,7 @@
 
 Everything waiting on Brandon. Clears in under an hour a week. One screen per item; detail is linked, never pasted. Loop: `wiki/loops/brandon-queue.md`.
 
-**This week: about 60 minutes** (item 3 can wait a week).
+**This week: about 70 minutes** (items 3 and 4 can wait a week).
 
 ## Waiting on Brandon
 
@@ -26,12 +26,13 @@ Decide: nothing; reply "done" with the booking link and address.
 Squarespace can't be built from here (its API can't create digital products or pages). Follow `labs/truck-note-to-invoice/squarespace/build-sheet.md`: short links, the $79 product with the Start Here PDF, the Lab page, and one line in the order email. Keep everything hidden until item 1 passes.
 Decide: nothing; reply "built".
 
-### 4 · Saskatoon Data Map: repo made · nothing to do yet
-Verdict: `FranklinKinetics/saskatoon-data-map` exists (private) with the working build on `main`.
-• Kept private on purpose: making it public publishes the map, so it waits for its G1 packet.
-• At G1, two clicks: Settings → General → Change visibility → Public; then Settings → Pages → Source: GitHub Actions. The crew runs the first refresh.
-• Next from the crew: Lab page (Fenn), clearance (Vera), then the G1 packet here.
-Decide: nothing yet.
+### 4 · G1 Release · Saskatoon Data Map: map and page · 2026-12-06 · ~10 min
+Verdict: release it free, like Regina. Vera cleared it; no flags.
+• **Look first (3 min):** the preview link in this week's chat, on your phone. Tap your neighbourhood, then "Assessed vs. what homes sold for".
+• Releasing = two clicks on GitHub (`FranklinKinetics/saskatoon-data-map`): Settings → General → Change visibility → Public; Settings → Pages → Source: GitHub Actions. The crew runs the first refresh and sends the live link. The store page (`labs/saskatoon-data-map/page.md`) goes up once the booking link (item 2) exists.
+• Safety call made by Vera: 16 affordable housing projects serving people fleeing domestic violence have no pin on the map.
+Decide: make the map public? → pass · pass with changes · hold
+Detail: `labs/saskatoon-data-map/` (page.md, clearance.md, brief.md)
 
 ## Done
 | Date | Item | Outcome |

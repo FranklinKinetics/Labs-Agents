@@ -1,14 +1,14 @@
 # Lab card. Created 2026-12-06 at Brandon's request: "another Regina data map but this time for Saskatoon".
 name: "Saskatoon Data Map"
 slug: "saskatoon-data-map"
-status: building     # build works: github.com/FranklinKinetics/saskatoon-data-map (private until G1); next: page (Fenn), clearance (Vera)
+status: cleared      # repo github.com/FranklinKinetics/saskatoon-data-map (private until G1); page.md and clearance.md done; G1 packet in QUEUE item 4
 killed_reason: ""
 
 audience:
   buyer: civic
   story_speaks_to: "sme-owner"
 job_to_be_done: "Shows what Saskatoon's homes are assessed at (and how that compares with what they sold for), what is being built, the land the City sells and where zoning allows more homes, on one map that refreshes itself every week."
-rotor_lesson: "TBD (Fenn)"
+rotor_lesson: "The numbers you need are usually already published. What's missing is someone whose job it is to read them every week."
 
 call_path:
   leads_to: "automation"
