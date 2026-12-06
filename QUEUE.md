@@ -2,7 +2,7 @@
 
 Everything waiting on Brandon. Clears in under an hour a week. One screen per item; detail is linked, never pasted. Loop: `wiki/loops/brandon-queue.md`.
 
-**This week: about 70 minutes** (items 3 and 4 can wait a week).
+**This week: about 60 minutes** (item 3 can wait a week). Item 4 is for next week (~10 min).
 
 ## Waiting on Brandon
 
