@@ -1,6 +1,6 @@
 # Brief: Saskatoon Data Map
 
-Mack, 2026-12-06. Brandon asked for "another Regina data map but for Saskatoon", replicating as much of the data as possible, plus any new sources worth using. Build is in `build/` (working, not public).
+Mack, 2026-12-06. Brandon asked for "another Regina data map but for Saskatoon", replicating as much of the data as possible, plus any new sources worth using. Build: `FranklinKinetics/saskatoon-data-map` (working, private until G1).
 
 ## Verdict
 Buildable now, and in one way better than Regina: Saskatoon publishes **every property's assessment and the sale prices behind it**, which Regina's map had to estimate from the Census. The one big loss: **Saskatoon publishes no permit-by-permit data**, so there are no permit dots. Permits are charted from 142 monthly PDF reports instead (back to January 2015, longer than Regina's history).
@@ -54,4 +54,4 @@ The Hook is the same as Regina's: a map a business owner opens on a phone and re
 ## Next
 1. Fenn: Lab page to the checklist (`wiki/loops/lab-release.md`), with the business-owner path.
 2. Vera: clearance, including the City of Saskatoon terms above.
-3. Brandon: a public repo for the weekly refresh (QUEUE), then G1.
+3. G1: Brandon makes the repo public and turns on Pages; the crew runs the first refresh.

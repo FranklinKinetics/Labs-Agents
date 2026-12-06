@@ -26,12 +26,12 @@ Decide: nothing; reply "done" with the booking link and address.
 Squarespace can't be built from here (its API can't create digital products or pages). Follow `labs/truck-note-to-invoice/squarespace/build-sheet.md`: short links, the $79 product with the Start Here PDF, the Lab page, and one line in the order email. Keep everything hidden until item 1 passes.
 Decide: nothing; reply "built".
 
-### 4 · Saskatoon Data Map: a home for it · ~10 min · no rush, before its G1
-Verdict: the map works (`labs/saskatoon-data-map/build/`); it needs its own public GitHub repo to refresh itself weekly, like Regina's.
-• Create an empty **public** repo `saskatoon-data-map` (no README), turn on Pages → GitHub Actions, and tell the crew. The crew moves the build in and runs the first refresh.
-• New vs Regina: home values from the City's own assessments, assessed vs. sold, City land sales, affordable housing. Lost: permit dots (Saskatoon publishes monthly totals only).
-• Page (Fenn) and clearance (Vera) come next; the G1 packet follows.
-Decide: nothing; reply "repo made".
+### 4 · Saskatoon Data Map: repo made · nothing to do yet
+Verdict: `FranklinKinetics/saskatoon-data-map` exists (private) with the working build on `main`.
+• Kept private on purpose: making it public publishes the map, so it waits for its G1 packet.
+• At G1, two clicks: Settings → General → Change visibility → Public; then Settings → Pages → Source: GitHub Actions. The crew runs the first refresh.
+• Next from the crew: Lab page (Fenn), clearance (Vera), then the G1 packet here.
+Decide: nothing yet.
 
 ## Done
 | Date | Item | Outcome |

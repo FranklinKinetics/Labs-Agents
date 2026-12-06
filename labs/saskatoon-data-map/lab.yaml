@@ -1,7 +1,7 @@
 # Lab card. Created 2026-12-06 at Brandon's request: "another Regina data map but this time for Saskatoon".
 name: "Saskatoon Data Map"
 slug: "saskatoon-data-map"
-status: building     # build works (build/); next: page (Fenn), clearance (Vera)
+status: building     # build works: github.com/FranklinKinetics/saskatoon-data-map (private until G1); next: page (Fenn), clearance (Vera)
 killed_reason: ""
 
 audience:

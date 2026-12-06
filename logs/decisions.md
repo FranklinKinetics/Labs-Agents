@@ -153,3 +153,4 @@ The record of truth. Brandon's decisions only, newest at the bottom. Include the
 | 2026-11-27 | The $79 product is a Squarespace digital product that delivers a Start Here PDF; setup details come back by email reply (no separate form). | Claude Code |
 | 2026-11-27 | Environment network: allowed Squarespace's style, image and font hosts (static1, assets, images CDN, definitions.sqspcdn.com, Typekit, Google Fonts) to match the brand. | Claude Code |
 | 2026-12-06 | Build a **Saskatoon Data Map** as a new Lab, replicating the Regina Data Map's data where Saskatoon publishes it, and adding new sources where useful. | Claude Code (Brandon's request) |
+| 2026-12-06 | Saskatoon Data Map gets its own repo, `FranklinKinetics/saskatoon-data-map`, created private by the crew at Brandon's request ("make the repo"). It goes public at G1. | Claude Code (Brandon's request) |
