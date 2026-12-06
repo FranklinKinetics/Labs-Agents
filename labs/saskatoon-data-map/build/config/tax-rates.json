@@ -1,0 +1,19 @@
+{
+  "_about": "City of Saskatoon and Saskatoon Public Library mill rates and residential/commercial mill rate factors, typed from the City's 'Saskatoon Property Tax Mill Rate History 2018 - 2026' PDF (linked from saskatoon.ca Tax Rates & Mill Rates). 2021 was a reassessment year. Add next year at the end each spring. Education tax (set by the Province) is not included.",
+  "source": "https://www.saskatoon.ca/sites/default/files/media/documents/Historical%20tax%20Rate%202018-2026.pdf",
+  "current": {"year": 2026, "pov_residential": 0.80, "pov_commercial": 0.85,
+              "rate_residential": {"city": 0.0080291, "library": 0.0007844, "education": 0.0042700},
+              "rate_commercial": {"city": 0.0130842, "library": 0.0012782, "education": 0.0063700},
+              "url": "https://www.saskatoon.ca/services-residents/myproperty/property-tax/tax-rates-mill-rates"},
+  "years": [
+    {"year": 2018, "city": 6.5426, "library": 0.6535, "residential": 0.9311, "commercial": 1.2007},
+    {"year": 2019, "city": 6.8161, "library": 0.6951, "residential": 0.9335, "commercial": 1.1957},
+    {"year": 2020, "city": 7.0802, "library": 0.7298, "residential": 0.9322, "commercial": 1.2007},
+    {"year": 2021, "city": 7.8703, "library": 0.8113, "residential": 0.8860, "commercial": 1.3405},
+    {"year": 2022, "city": 8.1836, "library": 0.8430, "residential": 0.8853, "commercial": 1.3444},
+    {"year": 2023, "city": 8.5034, "library": 0.8907, "residential": 0.8892, "commercial": 1.3502},
+    {"year": 2024, "city": 9.0532, "library": 0.9289, "residential": 0.8871, "commercial": 1.3645},
+    {"year": 2025, "city": 8.5858, "library": 0.8627, "residential": 0.8724, "commercial": 1.4404},
+    {"year": 2026, "city": 9.1147, "library": 0.8904, "residential": 0.8809, "commercial": 1.4355}
+  ]
+}

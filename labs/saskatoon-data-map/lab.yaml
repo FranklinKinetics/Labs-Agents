@@ -1,0 +1,55 @@
+# Lab card. Created 2026-12-06 at Brandon's request: "another Regina data map but this time for Saskatoon".
+name: "Saskatoon Data Map"
+slug: "saskatoon-data-map"
+status: building     # build works (build/); next: page (Fenn), clearance (Vera)
+killed_reason: ""
+
+audience:
+  buyer: civic
+  story_speaks_to: "sme-owner"
+job_to_be_done: "Shows what Saskatoon's homes are assessed at (and how that compares with what they sold for), what is being built, the land the City sells and where zoning allows more homes, on one map that refreshes itself every week."
+rotor_lesson: "TBD (Fenn)"
+
+call_path:
+  leads_to: "automation"
+  how: "Map on a phone -> 'the City's 142 PDF reports read themselves every week' -> 'our reports could too' -> call -> State Map Diagnostic -> reporting automation"
+
+four_proofs:
+  speed: "One crew session from request to working build (2026-12-06); Brandon 0 hours so far."
+  abundance: "76,373 property assessments with 13,007 sale prices, 3,823 City land lots, 109 affordable housing projects, 142 monthly permit reports since 2015, all already public."
+  craft: "Reads every monthly permit PDF and checks each adds up to its own totals; neighbourhood medians from per-property data with nothing personal saved; one offline-capable HTML file that refreshes weekly."
+  goodwill: "Free map, no sign-up."
+
+sources:
+  - {name: "City of Saskatoon Monthly Building Permit Reports (PDF, 2015-)", url: "https://www.saskatoon.ca/services-residents/homebuilding-renovations-improvements/building-property-information/permit-data-reports", licence: "City of Saskatoon open data terms (no formal licence; see brief.md)", notes: "totals by class only; no per-permit data"}
+  - {name: "Property assessments, Assessed and Adjusted Values", url: "https://services2.arcgis.com/eJz9754Ox6TaFSC2/arcgis/rest/services/PropertyAssessmentPRD/FeatureServer/9", licence: "City of Saskatoon open data terms", notes: "aggregated to neighbourhoods only"}
+  - {name: "Neighbourhoods, parcels, City land inventory", url: "https://gisext.saskatoon.ca/arcgisod/rest/services/OD/LandSurface/MapServer", licence: "City of Saskatoon open data terms", notes: "Tax Title lots counted only"}
+  - {name: "Affordable housing projects", url: "https://services2.arcgis.com/eJz9754Ox6TaFSC2/arcgis/rest/services/Affordable_Housing_shp/FeatureServer/0", licence: "City of Saskatoon open data terms", notes: "organisation names dropped"}
+  - {name: "Multiple-unit and four-unit lots; proposed corridor growth area", url: "https://services2.arcgis.com/eJz9754Ox6TaFSC2/arcgis/rest/services", licence: "City of Saskatoon open data terms", notes: "counts per neighbourhood"}
+  - {name: "Road network", url: "https://gisext.saskatoon.ca/arcgis/rest/services/OD/Transportation/MapServer/0", licence: "City of Saskatoon open data terms", notes: "major roads only"}
+  - {name: "Mill rate history 2018-2026 and 2026 tax rates", url: "https://www.saskatoon.ca/services-residents/myproperty/property-tax/tax-rates-mill-rates", licence: "City of Saskatoon open data terms", notes: "typed into build/config/tax-rates.json; checked against published 2026 rates"}
+  - {name: "Statistics Canada 17-10-0155-01 and 17-10-0149-01", url: "https://www150.statcan.gc.ca/", licence: "Statistics Canada Open Licence", notes: "Saskatoon CY 2954; Saskatoon CMA 35"}
+  - {name: "CMHC Rental Market Survey, Saskatoon CY", url: "https://www03.cmhc-schl.gc.ca/hmip-pimh/", licence: "CMHC terms (as for Regina)", notes: "CSD 4711066"}
+
+hours:
+  brandon: 0
+  crew_sessions: 1
+
+offer:
+  free_layer: "The live map and a saved copy"
+  paid_layer: "TBD (Ines price read, if any; the Regina map's offer is still TBD too)"
+  price_cad: null
+  format: "web-app"
+  checkout: ""
+  refund_terms: ""
+
+release:
+  date: ""
+  store_url: ""
+
+signals:
+  visits: 0
+  contacts: 0
+  calls: 0
+  clients: 0
+  log: []

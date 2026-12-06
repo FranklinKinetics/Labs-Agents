@@ -12,3 +12,5 @@ Raw ideas. Ines checks the Four Proofs and the Call Path before starting one (no
 | Truck Note to Invoice | sme-owner (trades) | Work-order photo or voice note → invoice ready to check and send, in the owner's own AI. Hook for discovery test 1; leads to the invoicing automation. | cleared; waiting on G1 (`QUEUE.md`) |
 | Overdue Chaser | sme-owner (trades) | Paste the receivables report → reminders drafted by age. Runner-up to Truck Note. | spark |
 | Quote follow-up check | sme-owner (trades) | Where quotes die without a follow-up. Runner-up to invoicing; no legal clock, no live prospect. | spark |
+| Saskatoon Data Map | civic / sme-owner | The Regina Data Map for Saskatoon (Brandon, 2026-12-06). No per-permit data in Saskatoon; adds assessments vs. sales, City land sales, affordable housing, four-unit zoning. | building: `labs/saskatoon-data-map/` |
+| Saskatoon sole-source tracker | sme-owner | 703 City contracts awarded without a full tender (vendor, amount, reason, 2022 on), City of Saskatoon open data. For owners who sell to the City. Found while building the Saskatoon map. | spark |
