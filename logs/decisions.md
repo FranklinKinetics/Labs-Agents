@@ -154,3 +154,6 @@ The record of truth. Brandon's decisions only, newest at the bottom. Include the
 | 2026-11-27 | Environment network: allowed Squarespace's style, image and font hosts (static1, assets, images CDN, definitions.sqspcdn.com, Typekit, Google Fonts) to match the brand. | Claude Code |
 | 2026-12-06 | Build a **Saskatoon Data Map** as a new Lab, replicating the Regina Data Map's data where Saskatoon publishes it, and adding new sources where useful. | Claude Code (Brandon's request) |
 | 2026-12-06 | Saskatoon Data Map gets its own repo, `FranklinKinetics/saskatoon-data-map`, created private by the crew at Brandon's request ("make the repo"). It goes public at G1. | Claude Code (Brandon's request) |
+
+## 2026-12-12 · Saskatoon Data Map: G1 passed (source: chat)
+Brandon: "I want to get this lab up on the website." Read as a pass on QUEUE item 4. Release follows the Regina pattern: map on GitHub Pages at saskatoon-map.franklinkinetics.com, free product in the Labs store at /labs/p/saskatoon-data-map. CTA is the contact page with ?ref until the booking link exists. Brandon's clicks: `labs/saskatoon-data-map/squarespace/build-sheet.md`.

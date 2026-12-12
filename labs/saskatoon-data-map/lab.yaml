@@ -1,7 +1,7 @@
 # Lab card. Created 2026-12-06 at Brandon's request: "another Regina data map but this time for Saskatoon".
 name: "Saskatoon Data Map"
 slug: "saskatoon-data-map"
-status: cleared      # repo github.com/FranklinKinetics/saskatoon-data-map (private until G1); page.md and clearance.md done; G1 packet in QUEUE item 4
+status: cleared      # G1 passed 2026-12-12; waiting on Brandon's release clicks (squarespace/build-sheet.md), then released
 killed_reason: ""
 
 audience:
@@ -45,7 +45,7 @@ offer:
 
 release:
   date: ""
-  store_url: ""
+  store_url: ""        # planned: franklinkinetics.com/labs/p/saskatoon-data-map; map at saskatoon-map.franklinkinetics.com
 
 signals:
   visits: 0

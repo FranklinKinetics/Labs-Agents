@@ -1,6 +1,6 @@
 # Page draft · Saskatoon Data Map (Fenn, 2026-12-06)
 
-Status: **draft for Vera's clearance**, then G1. Built to the eight-point checklist in `wiki/loops/lab-release.md`; the numbers in brackets are for Vera. Every number below comes from `out/product-facts.json`, written by each build of the map's repo; Fenn re-reads them on release day.
+Status: **G1 passed 2026-12-12**; release copy is in `squarespace/build-sheet.md` (figures refreshed 2026-12-12). Built to the eight-point checklist in `wiki/loops/lab-release.md`; the numbers in brackets are for Vera. Every number below comes from `out/product-facts.json`, written by each build of the map's repo; Fenn re-reads them on release day.
 
 ---
 
@@ -18,7 +18,7 @@ A few things it shows today:
 - The typical single-unit home in Saskatoon is assessed at **$402,100**.
 - Across **13,007** sales the City lists, assessments land at **101%** of the sale price. Pleasant Hill is at **110%**; Kelsey-Woodlawn at **96%**.
 - From January to October 2026, Saskatoon permitted **4,207** new homes, suites included, against **3,383** by the same point in 2025.
-- The City has sold **3,578** lots of its own land since 2004.
+- The City has sold **3,582** lots of its own land since 2004.
 
 No single home's value or sale price is on the map; everything is a neighbourhood median.
 

@@ -2,7 +2,7 @@
 
 Everything waiting on Brandon. Clears in under an hour a week. One screen per item; detail is linked, never pasted. Loop: `wiki/loops/brandon-queue.md`.
 
-**This week: about 60 minutes** (item 3 can wait a week). Item 4 is for next week (~10 min).
+**This week: about 55 minutes**: items 4 and 2 first; 1 and 3 can wait a week.
 
 ## Waiting on Brandon
 
@@ -26,15 +26,16 @@ Decide: nothing; reply "done" with the booking link and address.
 Squarespace can't be built from here (its API can't create digital products or pages). Follow `labs/truck-note-to-invoice/squarespace/build-sheet.md`: short links, the $79 product with the Start Here PDF, the Lab page, and one line in the order email. Keep everything hidden until item 1 passes.
 Decide: nothing; reply "built".
 
-### 4 · G1 Release · Saskatoon Data Map: map and page · 2026-12-06 · ~10 min
-Verdict: release it free, like Regina. Vera cleared it; no flags.
-• **Look first (3 min):** the preview link in this week's chat, on your phone. Tap your neighbourhood, then "Assessed vs. what homes sold for".
-• Releasing = two clicks on GitHub (`FranklinKinetics/saskatoon-data-map`): Settings → General → Change visibility → Public; Settings → Pages → Source: GitHub Actions. The crew runs the first refresh and sends the live link. The store page (`labs/saskatoon-data-map/page.md`) goes up once the booking link (item 2) exists.
-• Safety call made by Vera: 16 affordable housing projects serving people fleeing domestic violence have no pin on the map.
-Decide: make the map public? → pass · pass with changes · hold
-Detail: `labs/saskatoon-data-map/` (page.md, clearance.md, brief.md)
+### 4 · Release · Saskatoon Data Map · G1 passed 2026-12-12 · ~15 min
+Verdict: you passed it ("get this lab up on the website"); only your logins can finish it.
+• Squarespace DNS: one CNAME record, `saskatoon-map` → `franklinkinetics.github.io`.
+• GitHub: repo Public, Pages on (custom domain), one variable, run the refresh.
+• Squarespace: duplicate the Regina product, paste the cleared copy, upload the file. CTA is "Start a conversation" until the booking link exists.
+Decide: nothing; reply "live".
+Detail: `labs/saskatoon-data-map/squarespace/build-sheet.md`
 
 ## Done
 | Date | Item | Outcome |
 |---|---|---|
+| 2026-12-12 | Saskatoon Data Map G1 | pass (source: chat) |
 | 2026-11-26 | Invoice Clock G1 packet | withdrawn: Brandon chose a useful tool instead (Truck Note to Invoice) |

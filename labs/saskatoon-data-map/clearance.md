@@ -31,3 +31,5 @@ Nice to fix: the page headline says "worth"; the map answers with City assessmen
 Open question (not a flag): should the map itself carry the one call CTA, or only the page? Same question for the Regina retrofit. Ines to decide with the retrofit.
 Flag to Brandon: none.
 Verdict: CLEARED for G1.
+
+2026-12-12 · release-day re-check (Vera): figures refreshed from the build of 2026-12-12 (lots sold 3,578 → 3,582; others unchanged; still 142 reports, latest October 2026). The booking link doesn't exist yet, so the one CTA is "Start a conversation" → franklinkinetics.com/contact?ref=saskatoon-data-map until QUEUE item 2 is done. Still one CTA, still tracked by ref: pass as a stand-in. No new flags.
